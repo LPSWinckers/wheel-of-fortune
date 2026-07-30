@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "players": [
+    {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "name": "Teamlid 1",
+      "createdAt": "2026-07-29T10:00:00Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222222",
+      "name": "Teamlid 2",
+      "createdAt": "2026-07-29T10:00:00Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-333333333333",
+      "name": "Teamlid 3",
+      "createdAt": "2026-07-29T10:00:00Z"
+    }
+  ],
+  "boards": [
+    {
+      "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "name": "Standaard Punishment Wheel",
+      "backgroundColor": "#16182A",
+      "pointerColor": "#FFB84D",
+      "segments": [
+        {
+          "id": "aaaaaaa1-aaaa-4aaa-8aaa-aaaaaaaaaaa1",
+          "text": "Trakteer het team op koffie",
+          "weight": 2,
+          "fontSize": 18,
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#5B5BD6"
+        },
+        {
+          "id": "aaaaaaa2-aaaa-4aaa-8aaa-aaaaaaaaaaa2",
+          "text": "Schrijf de retro-samenvatting",
+          "weight": 1,
+          "fontSize": 18,
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#D45D79"
+        },
+        {
+          "id": "aaaaaaa3-aaaa-4aaa-8aaa-aaaaaaaaaaa3",
+          "text": "Ruim de backlog op",
+          "weight": 2,
+          "fontSize": 18,
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#287C7A"
+        },
+        {
+          "id": "aaaaaaa4-aaaa-4aaa-8aaa-aaaaaaaaaaa4",
+          "text": "Doe de volgende stand-up op één been",
+          "weight": 1,
+          "fontSize": 16,
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#D68B42"
+        },
+        {
+          "id": "aaaaaaa5-aaaa-4aaa-8aaa-aaaaaaaaaaa5",
+          "text": "Maak een ontbrekende test",
+          "weight": 2,
+          "fontSize": 18,
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#3D83C6"
+        },
+        {
+          "id": "aaaaaaa6-aaaa-4aaa-8aaa-aaaaaaaaaaa6",
+          "text": "Neem snacks mee voor het team",
+          "weight": 1,
+          "fontSize": 18,
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#9B5CC4"
+        }
+      ],
+      "createdAt": "2026-07-29T10:00:00Z",
+      "updatedAt": "2026-07-29T10:00:00Z"
+    }
+  ],
+  "spins": []
+}

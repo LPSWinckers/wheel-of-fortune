@@ -1,0 +1,12 @@
+node_modules/
+.next/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.pytest-tmp/
+.venv/
+backend/db/data.json
+backend/db/*.tmp
+.env
+frontend/.env.local

@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Backend: FastAPI",
+      "type": "shell",
+      "command": "$port = (Get-Content .env | Where-Object { $_ -match '^BACKEND_PORT=' } | Select-Object -First 1) -replace '^BACKEND_PORT=', ''; if (-not $port) { throw 'BACKEND_PORT ontbreekt in backend/.env' }; ..\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --reload --port $port",
+      "options": { "cwd": "${workspaceFolder}/backend" },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "python",
+        "pattern": { "regexp": "^(.*)$", "message": 1 },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Uvicorn running on",
+          "endsPattern": "Application startup complete"
+        }
+      },
+      "presentation": { "group": "punishment-wheel", "panel": "dedicated", "reveal": "always" }
+    },
+    {
+      "label": "Frontend: Next.js",
+      "type": "shell",
+      "command": "$port = (Get-Content .env | Where-Object { $_ -match '^FRONTEND_PORT=' } | Select-Object -First 1) -replace '^FRONTEND_PORT=', ''; if (-not $port) { throw 'FRONTEND_PORT ontbreekt in frontend/.env' }; $env:PORT = $port; npm run dev",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "next",
+        "pattern": { "regexp": "^(.*)$", "message": 1 },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "ready - started server",
+          "endsPattern": "ready - started server"
+        }
+      },
+      "presentation": { "group": "punishment-wheel", "panel": "dedicated", "reveal": "always" }
+    },
+    {
+      "label": "Run application",
+      "dependsOn": ["Backend: FastAPI", "Frontend: Next.js"],
+      "dependsOrder": "parallel",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}
